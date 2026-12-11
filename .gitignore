@@ -1,0 +1,29 @@
+# Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Backend
+target/
+*.class
+*.jar
+*.war
+
+# Environment & secrets
+.env
+.env.*
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
