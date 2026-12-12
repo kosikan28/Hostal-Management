@@ -31,7 +31,8 @@ export function AuthProvider({ children }) {
     setUser(null);
   };
 
-  const isAdmin = user?.role === 'WARDEN';
+  const normalizedRole = user?.role?.toUpperCase().replace(/^ROLE_/, '');
+  const isAdmin = normalizedRole === 'ADMIN' || normalizedRole === 'WARDEN';
 
   return (
     <AuthContext.Provider value={{ user, isAdmin, login, register, logout }}>
